@@ -1,0 +1,3 @@
+# Python 3.10+; FFmpeg/ffprobe and a Korean-capable font are installed separately.
+Pillow>=10.0
+fonttools>=4.40

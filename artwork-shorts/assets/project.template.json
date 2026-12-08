@@ -1,0 +1,367 @@
+{
+  "schema_version": "6.0",
+  "project_id": "archive-short-v60",
+  "category": "painting",
+  "ip_tier": "A",
+  "pacing_mode": "viral_short",
+  "ending_mode": "stamp_loop",
+  "series_badge": {
+    "enabled": false,
+    "text_ko": "STILL & STORY · 아카이브의 비밀 #01",
+    "text_en": "STILL & STORY · ARCHIVE SECRETS #01",
+    "text_ja": "STILL & STORY · アーカイブの秘密 #01",
+    "y_px": 120
+  },
+  "audio": {
+    "audio_mode": "kinetic_foley",
+    "target_lufs": -16.0,
+    "hook_sfx": "assets/sfx/hook_hit.wav",
+    "transition_sfx": "assets/sfx/whoosh_soft.wav",
+    "reveal_sfx": "assets/sfx/pencil_trace.wav",
+    "voice_track": {
+      "enabled": false,
+      "ko": "assets/voice_ko.wav",
+      "bgm_duck_db": -14.0
+    }
+  },
+  "ending": {
+    "mode": "stamp_loop",
+    "stamp_duration_sec": 2.7,
+    "loop_crossfade_sec": 0.15
+  },
+  "language": "ko",
+  "benchmark": {
+    "url": "https://www.youtube.com/watch?v=6W_wee6bETM",
+    "inspection": "reference_formula_v4_5_global",
+    "notes": "V4.5: V4.4 6대 핵심(무암막 자막·0.00초 즉시 음악 발음·Cut 1 히어로 완결 구도·심리스 소프트 디졸브·4차원 전수 해부 스토리라인·4개 언어 7단 큐레이터 고정댓글) + ⑦ 4K 마스터 원본 기반 4:5(1080x1350) 인스타그램 캐러셀 카드 세트 및 인스타 캡션(instagram_caption_{lang}.txt) 동시 생성"
+  },
+  "complexity_analysis": {
+    "visual_score": 4,
+    "visual_factors": {
+      "distinct_subjects": 7,
+      "independent_character_groups": 1,
+      "spatial_layers": 3,
+      "micro_details_or_text": true,
+      "heavy_linework_or_vivid_ink": true,
+      "valid_independent_rois": 9,
+      "covered_spatial_zones": [
+        "center_hero",
+        "mid_left",
+        "mid_right",
+        "top_detail",
+        "bottom_detail"
+      ]
+    },
+    "narrative_score": 4,
+    "narrative_factors": {
+      "must_include_claims_count": 8,
+      "covered_narrative_dimensions": [
+        "visual_core",
+        "detail_technique",
+        "historical_human_drama",
+        "twist_archival_legacy"
+      ],
+      "contrast_or_twist_axes": 2,
+      "temporal_stages": 3,
+      "min_sentences_under_22chars": 9
+    },
+    "tier": "tier2_composite",
+    "recommended_cut_range": [
+      8,
+      12
+    ],
+    "selected_cut_count": 9,
+    "special_techniques": [
+      "hero_opening_cut",
+      "soft_dissolve_flow",
+      "midway_anchor_shot",
+      "zero_delay_audio"
+    ],
+    "min_buildup_floor_sec": 24.5,
+    "target_buildup_sec": 28.5,
+    "ending_hold_sec": 6.0,
+    "rationale": ""
+  },
+  "readability_policy": {
+    "enforce_duration_floor": true,
+    "fast_montage_max_chars": 10,
+    "fast_montage_max_lines": 1,
+    "max_two_line_ratio": 0.5,
+    "max_consecutive_two_line": 2,
+    "jump_buffer_threshold": 0.45,
+    "jump_buffer_sec": 0.2,
+    "cut1_max_upscale": 1.65,
+    "max_adjacent_iou": 0.55,
+    "default_transition": "dissolve",
+    "default_transition_seconds": 0.22,
+    "subtitle_style": {
+      "font_size_px": 68,
+      "stroke_width_px": 6,
+      "semantic_red_hex": "#FF4D4D",
+      "semantic_blue_hex": "#52B0FF",
+      "adaptive_scrim": "off",
+      "text_shadow": "crisp_tight",
+      "color_collision_guard": false
+    }
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "font_path": "C:\\Windows\\Fonts\\malgunbd.ttf",
+    "serif_font_path": "C:\\Windows\\Fonts\\batang.ttc",
+    "font_size": 68,
+    "background": "#101014",
+    "caption_box": [
+      72,
+      1180,
+      1008,
+      1560
+    ],
+    "semantic_colors": {
+      "red": "#FF4D4D",
+      "blue": "#52B0FF"
+    },
+    "max_upscale": 2.0
+  },
+  "artwork": {
+    "title": "",
+    "artist": "",
+    "date_display": "",
+    "source_url": "",
+    "spec_or_rarity": "",
+    "collection_or_publisher": "",
+    "image": {
+      "path": "media/artwork/artwork.jpg",
+      "sha256": "",
+      "width": 0,
+      "height": 0
+    },
+    "preprocess": {
+      "upscaled_4k": false,
+      "preserve_grain": true,
+      "original_sha256": "",
+      "original_width": 0,
+      "original_height": 0
+    },
+    "rights": {
+      "status": "pending",
+      "basis": "",
+      "license_url": "",
+      "commercial_use": false,
+      "derivatives": false,
+      "territory_review": "pending",
+      "territory_note": "",
+      "transformative_use_note": "",
+      "attribution_required": false,
+      "attribution": "",
+      "evidence": [],
+      "work_rights": "pending",
+      "reproduction_rights": "pending"
+    }
+  },
+  "music": {
+    "title": "",
+    "creator": "",
+    "source_url": "",
+    "path": "media/music.ogg",
+    "sha256": "",
+    "rights": {
+      "status": "pending",
+      "basis": "",
+      "license_url": "",
+      "commercial_use": false,
+      "derivatives": false,
+      "territory_review": "pending",
+      "territory_note": "",
+      "attribution_required": false,
+      "attribution": "",
+      "evidence": [],
+      "composition_rights": "pending",
+      "recording_rights": "pending",
+      "sync_allowed": false,
+      "content_id_status": "unknown",
+      "content_id_note": ""
+    },
+    "sync": {
+      "enabled": true,
+      "sync_mode": "direct_fit",
+      "auto_trim_leading_silence": true,
+      "build_up_start_ms": 0,
+      "build_up_loop_region_ms": null,
+      "sub_drop_ms": null,
+      "drop_timestamp_ms": 28500,
+      "sync_target": "white_archive_ending"
+    },
+    "start_seconds": 0,
+    "volume_db": 0,
+    "target_lufs": -18,
+    "fade_in": 0.0,
+    "fade_out": 1.5,
+    "loop": false
+  },
+  "research": {
+    "sources": [],
+    "claims": [],
+    "points": []
+  },
+  "story": {
+    "hook": "",
+    "thesis": "",
+    "original_commentary": false,
+    "enforce_v2_limits": true,
+    "auto_duration": false,
+    "reasoning": "",
+    "cuts": [],
+    "punchline": {
+      "enabled": true,
+      "cut_type": "climax_fullshot",
+      "pacing": "climax_hold",
+      "duration": 3.5,
+      "transition": "dissolve",
+      "transition_seconds": 0.25,
+      "caption": "",
+      "claim_ids": []
+    },
+    "ending": {
+      "style": "white_archive",
+      "duration": 6.0,
+      "background": "#FFFFFF",
+      "drop_shadow": true,
+      "caption": "",
+      "archive_plaque": {
+        "title_year": "",
+        "creator": "",
+        "spec_or_rarity": "",
+        "collection_or_publisher": ""
+      },
+      "claim_ids": []
+    }
+  },
+  "locales": {
+    "required_languages": [
+      "ko",
+      "ja",
+      "en"
+    ],
+    "default_language": "ko",
+    "files": {
+      "ko": "locales/ko.json",
+      "ja": "locales/ja.json",
+      "en": "locales/en.json"
+    }
+  },
+  "reviews": {
+    "policy": {
+      "status": "pending",
+      "reviewer": "",
+      "checked_at": "",
+      "image_sha256": "",
+      "full_image_reviewed": false,
+      "risks": {
+        "nudity": "unknown",
+        "sexualization": "unknown",
+        "sexualized_minors": "unknown",
+        "graphic_violence": "unknown",
+        "non_graphic_violence": "unknown",
+        "disturbing": "unknown",
+        "hate_symbols": "unknown",
+        "self_harm": "unknown"
+      },
+      "notes": "",
+      "official_urls": []
+    },
+    "editorial": {
+      "status": "pending",
+      "claims_verified": false,
+      "visual_points_verified": false,
+      "original_analysis": false,
+      "notes": ""
+    },
+    "storyboard": {
+      "status": "pending",
+      "plan_sha256": "",
+      "crops_reviewed": false,
+      "subtitles_reviewed": false,
+      "thumbnail_reviewed": false,
+      "notes": ""
+    },
+    "final": {
+      "status": "pending",
+      "video_sha256": "",
+      "watched_full": false,
+      "audio_checked": false,
+      "notes": ""
+    }
+  },
+  "publish": {
+    "title": "",
+    "description": "",
+    "pinned_comment": "",
+    "tags": [],
+    "instagram": {
+      "cover_hook_override": null,
+      "save_cta": "나중에 다시 꺼내 보려면 저장해 두세요.",
+      "archive_credit_line": "",
+      "hashtags": [
+        "#명화해설",
+        "#미술사",
+        "#서양미술사",
+        "#미술도슨트",
+        "#예술아카이브"
+      ]
+    }
+  },
+  "carousel": {
+    "enabled": true,
+    "aspect_ratio": "4:5",
+    "canvas_size": [
+      1080,
+      1350
+    ],
+    "slide_mode": "compact",
+    "max_slides": 20,
+    "compact_target_slides": 10,
+    "image_format": "jpg",
+    "jpeg_quality": 95,
+    "cover_options": {
+      "override_caption": null,
+      "show_swipe_cue": true,
+      "grid_safe_margin_top": 120
+    },
+    "overlay_ui": {
+      "show_page_number": true,
+      "page_number_position": "top_right",
+      "brand_logo_path": null,
+      "brand_logo_position": "top_left",
+      "brand_logo_opacity": 0.85
+    },
+    "subtitle_style_override": {
+      "font_size_px": 58,
+      "en_font_size_px": 52,
+      "stroke_width_px": 5,
+      "caption_box": [
+        72,
+        950,
+        1008,
+        1240
+      ],
+      "adaptive_scrim": "off",
+      "text_shadow": "crisp_tight"
+    },
+    "ending_layout": {
+      "art_box": [
+        72,
+        72,
+        1008,
+        990
+      ],
+      "plaque_box": [
+        440,
+        1030,
+        1008,
+        1280
+      ]
+    }
+  }
+}

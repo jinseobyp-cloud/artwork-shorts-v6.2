@@ -1,0 +1,14 @@
+interface:
+  display_name: 명화 감상 쇼츠
+  short_description: 권리와 유튜브 정책을 확인하고 명화 감상 쇼츠를 제작합니다
+  default_prompt: $artwork-shorts로 인물의 시선과 표정이 흥미로운 작품을 골라, 권리를 확인한 무료 BGM과 한국어 자막을
+    넣은 35초 쇼츠를 만들어줘.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
